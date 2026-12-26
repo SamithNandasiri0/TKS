@@ -1,5 +1,5 @@
 # TKS
-## SLTF Scoring Wi-Fi
+## Teakwondo Scoring Wi-Fi
 Scoring system for teakwondo
 
 ## How to clone
